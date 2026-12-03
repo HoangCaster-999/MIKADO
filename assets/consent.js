@@ -48,6 +48,10 @@
     else if (banner) { banner.hidden = false; banner.querySelector('button').focus(); }
   });
 
+  /* Jahreszahl im Seitenfuß der Rechtsseiten (Startseite: app.js) */
+  var year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+
   /* Seite „Cookie-Einstellungen“ */
   var settings = document.getElementById('consent-settings');
   if (settings) {
