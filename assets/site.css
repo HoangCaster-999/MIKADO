@@ -901,7 +901,7 @@ body.has-cart { padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px)); }
 .consent a { color: var(--gold-soft); }
 .consent__actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
-.footer__legal { display: inline-flex; gap: 18px; }
+.footer__legal { display: inline-flex; flex-wrap: wrap; gap: 8px 18px; }
 .footer__legal a, .footer__legal button {
   font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline;
 }
@@ -914,5 +914,25 @@ body.has-cart { padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px)); }
 .legal h2 { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin: 36px 0 10px; font-weight: 600; }
 .legal p { margin: 0 0 10px; line-height: 1.7; color: var(--muted); }
 .legal a { color: var(--gold-soft); }
+.legal ul { margin: 0 0 10px; padding-left: 20px; line-height: 1.7; color: var(--muted); }
+.legal li { margin-bottom: 4px; }
+.legal__stand { margin-top: 40px !important; font-size: 13px; color: var(--muted-2) !important; }
+
+.consent-settings { margin-top: 28px; display: grid; gap: 14px; }
+.consent-option {
+  display: flex; gap: 20px; align-items: flex-start; justify-content: space-between;
+  padding: 20px 22px; border: 1px solid var(--line-soft); border-radius: var(--r); background: var(--ink-2);
+}
+.consent-option h2 { margin: 0 0 6px; }
+.consent-option p { margin: 0; font-size: 14px; }
+.switch { display: inline-flex; align-items: center; gap: 10px; flex: none; font-size: 13px; font-weight: 600; color: var(--cream); cursor: pointer; }
+.switch input { appearance: none; -webkit-appearance: none; margin: 0; width: 44px; height: 24px; border-radius: 99px; background: var(--ink-4); border: 1px solid var(--line-soft); position: relative; cursor: pointer; transition: background .2s; }
+.switch input::after { content: ""; position: absolute; top: 2px; left: 2px; width: 18px; height: 18px; border-radius: 50%; background: var(--cream); transition: transform .2s; }
+.switch input:checked { background: var(--gold); border-color: var(--gold); }
+.switch input:checked::after { transform: translateX(20px); background: #1c1205; }
+.switch input:disabled { opacity: .6; cursor: default; }
+.consent-settings__actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-top: 6px; }
+.consent-settings__actions p { margin: 0; }
+@media (max-width: 600px) { .consent-option { flex-direction: column; gap: 14px; } }
 .legal + .footer { padding-top: 0; }
 .legal + .footer .footer__bottom { margin-top: 0; }

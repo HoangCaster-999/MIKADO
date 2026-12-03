@@ -48,6 +48,19 @@
     else if (banner) { banner.hidden = false; banner.querySelector('button').focus(); }
   });
 
+  /* Seite „Cookie-Einstellungen“ */
+  var settings = document.getElementById('consent-settings');
+  if (settings) {
+    var maps = document.getElementById('consent-maps');
+    var status = document.getElementById('consent-status');
+    maps.checked = read() === 'all';
+    settings.addEventListener('submit', function (e) {
+      e.preventDefault();
+      save(maps.checked ? 'all' : 'necessary');
+      status.textContent = 'Ihre Auswahl wurde gespeichert.';
+    });
+  }
+
   var stored = read();
   if (stored) apply(stored);
   else if (banner) banner.hidden = false;

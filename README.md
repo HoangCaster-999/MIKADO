@@ -24,7 +24,8 @@ Rồi vào http://127.0.0.1:8000.
 | `assets/site.css` | Toàn bộ giao diện + responsive + bản in. |
 | `assets/consent.js` | Cookie-Banner; Google Maps chỉ tải sau khi khách đồng ý (lưu trong `localStorage`). |
 | `assets/fonts.css` + `public/fonts/` | Font tự host (Anton, Cormorant Garamond, Inter) – không gọi Google Fonts. |
-| `impressum.html` | Trang Impressum (§ 5 DDG). |
+| `impressum.html`, `datenschutz.html`, `agb.html`, `widerruf.html` | Các trang pháp lý. **Còn thiếu email** – tìm `TODO` trong `impressum.html` và `datenschutz.html`. |
+| `cookie-einstellungen.html` | Trang bật/tắt Google Maps (dùng `assets/consent.js`). |
 | `public/images/` | Ảnh gốc chị gửi (tên tiếng Việt, giữ nguyên, không dùng trên web). |
 | `public/images/web/` | Ảnh dùng trên web, định dạng **.png**. **Trang web chỉ dùng thư mục này.** 30 ảnh món (~42,9 MB) + 5 logo thanh toán + 1 QR (~98 KB). |
 | `public/brand/` | Logo và icon (xem mục dưới). |
