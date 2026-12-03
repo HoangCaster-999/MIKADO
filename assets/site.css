@@ -875,3 +875,44 @@ body.has-cart { padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px)); }
   .request-fields { gap: 10px; }
   #cart-items { max-height: 280px; max-height: min(280px, 40svh); }
 }
+
+/* ---------------------------------------------------------- Karte: Einwilligung */
+.map { display: flex; }
+.map iframe { flex: 1; }
+.map__consent {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 16px; padding: 32px; text-align: center;
+}
+.map__consent svg { width: 34px; height: 34px; fill: var(--gold); }
+.map__consent p { margin: 0; max-width: 34ch; color: var(--muted); font-size: 14px; line-height: 1.6; }
+
+/* ---------------------------------------------------------- Cookie-Banner */
+.consent {
+  position: fixed; z-index: 1000; left: 16px; right: 16px; bottom: 16px;
+  max-width: 760px; margin: 0 auto; padding: 22px 24px;
+  display: flex; gap: 20px; align-items: flex-end; flex-wrap: wrap;
+  background: var(--ink-2); color: var(--cream);
+  border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow);
+}
+.consent[hidden] { display: none; }
+.consent__body { flex: 1 1 360px; }
+.consent h2 { margin: 0 0 8px; font-family: var(--f-display); font-weight: 500; font-size: 24px; color: var(--gold-soft); }
+.consent p { margin: 0; font-size: 13.5px; line-height: 1.6; color: var(--muted); }
+.consent a { color: var(--gold-soft); }
+.consent__actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.footer__legal { display: inline-flex; gap: 18px; }
+.footer__legal a, .footer__legal button {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline;
+}
+.footer__legal a:hover, .footer__legal button:hover { color: var(--gold-soft); }
+
+/* ---------------------------------------------------------- Impressum */
+.legal { padding: 64px 0 80px; }
+.legal .shell { max-width: 760px; }
+.legal h1 { font-family: var(--f-display); font-weight: 500; font-size: clamp(40px, 6vw, 60px); color: var(--gold-soft); margin: 0 0 32px; }
+.legal h2 { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin: 36px 0 10px; font-weight: 600; }
+.legal p { margin: 0 0 10px; line-height: 1.7; color: var(--muted); }
+.legal a { color: var(--gold-soft); }
+.legal + .footer { padding-top: 0; }
+.legal + .footer .footer__bottom { margin-top: 0; }

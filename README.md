@@ -22,6 +22,9 @@ Rồi vào http://127.0.0.1:8000.
 | `assets/menu.js` | Dựng thực đơn, tab danh mục, bộ lọc, tìm kiếm, bảng chú thích allergen. |
 | `assets/app.js` | Nav mobile, sticky nav, hiệu ứng reveal, năm ở footer. |
 | `assets/site.css` | Toàn bộ giao diện + responsive + bản in. |
+| `assets/consent.js` | Cookie-Banner; Google Maps chỉ tải sau khi khách đồng ý (lưu trong `localStorage`). |
+| `assets/fonts.css` + `public/fonts/` | Font tự host (Anton, Cormorant Garamond, Inter) – không gọi Google Fonts. |
+| `impressum.html` | Trang Impressum (§ 5 DDG). |
 | `public/images/` | Ảnh gốc chị gửi (tên tiếng Việt, giữ nguyên, không dùng trên web). |
 | `public/images/web/` | Ảnh dùng trên web, định dạng **.png**. **Trang web chỉ dùng thư mục này.** 30 ảnh món (~42,9 MB) + 5 logo thanh toán + 1 QR (~98 KB). |
 | `public/brand/` | Logo và icon (xem mục dưới). |
